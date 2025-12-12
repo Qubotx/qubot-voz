@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+env_voz/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Audio temporal
+*.wav
+temp_*.raw
+
+# Modelos
+models/
+
+# Logs
+*.log
+nohup.out
+
+# RNNoise build
+rnnoise/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
